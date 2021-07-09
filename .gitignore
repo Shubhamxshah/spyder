@@ -35,7 +35,6 @@ MANIFEST
 
 # Rope project folders
 .ropeproject/
-.vscode/
 result.xml
 
 # Pylint dirs/files
@@ -44,3 +43,5 @@ result.xml
 # Ignore setuptools development files in the PyLS subrepo
 external-deps/python-lsp-server/python_lsp_server.egg-info/
 external-deps/python-lsp-server/.installation-dir/
+config.bat
+node_modules
